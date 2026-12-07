@@ -23,7 +23,7 @@ Currently learning: Kubernetes, Terraform, Prometheus, Grafana, Python.
 | Backup and recovery | Cyber Backup (Cyberprotect), tape libraries, restore testing |
 | Monitoring and logging | Zabbix 7 (custom SNMP templates, LLD), Graylog |
 | Web infrastructure | Nginx, Apache, PHP, WordPress, Cloudflare (WAF, Workers, Turnstile), Redis |
-| Development | Java (Spring Boot, REST, JPA), PHP; AI-assisted development (Claude Code) |
+| Development | Java (Spring Boot, REST, JPA), PHP; AI-assisted development (Claude Code, Perplexity) |
 
 ## Selected projects
 
@@ -32,7 +32,6 @@ Currently learning: Kubernetes, Terraform, Prometheus, Grafana, Python.
 | [smart-categories-grid](https://github.com/gemuzkm/smart-categories-grid) | WordPress block and shortcode for responsive category grids; server-side rendering, cache invalidation, updates from GitHub releases |
 | [multi-level-category-menu](https://github.com/gemuzkm/multi-level-category-menu) | Cache- and CDN-friendly cascading category dropdowns for WordPress, served from static files |
 | [PDF-lazy-loader](https://github.com/gemuzkm/PDF-lazy-loader) | Click-to-load facade for embedded PDFs with optional Cloudflare Turnstile verification |
-| [zabbix-hdd-smart-linux](https://github.com/gemuzkm/zabbix-hdd-smart-linux) | Zabbix template and scripts for disk SMART monitoring with low-level discovery |
 | [dkms_SnapAPI_Module_1.0.7_RHEL_6.10](https://github.com/gemuzkm/dkms_SnapAPI_Module_1.0.7_RHEL_6.10) | Patched SnapAPI kernel module for backup agents on RHEL 6.10, built with DKMS |
 | [diplom-rest-c51](https://github.com/gemuzkm/diplom-rest-c51) | Spring Boot REST API with Docker Compose, Flyway and Swagger (TeachMeSkills final project) |
 
